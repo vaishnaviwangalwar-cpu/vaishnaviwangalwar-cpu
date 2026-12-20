@@ -1,14 +1,14 @@
- ![Header](./github-profile-header-compact.svg)
+ <!-- ![Header](./github-profile-header-compact.svg) -->
 
 Hi, I'm Vaishnavi 👋
 
-I'm an **AI & Data Science student** passionate about building intelligent, data-driven applications.
+I'm an **AI & Data Science undergraduate student** passionate about building intelligent, data-driven applications.
 
-I've built projects across **Machine Learning, Generative AI, RAG, AI Agents, and real-time ML systems**, while exploring data-driven applications and software engineering. I've also solved **200+ DSA problems** and actively explore new technologies through technical projects, communities, and hackathons.
+I've built projects across **Machine Learning, Data Science, Generative AI, RAG, AI Agents, and real-time ML systems**, while exploring data-driven applications and software engineering. I've also solved **200+ DSA problems** and am actively exploring **Agentic AI** and internship/job opportunities.
 
- **Currently:** strengthening my **DSA**, diving deeper into **System Design, MLOps, and Generative AI**.
+ **Currently:** Learning **System Design** and **Ai Engineering** .
 
----
+<!-- ---
 
 # 👩🏻‍💻 Tech Stack
 
@@ -82,7 +82,7 @@ I've built projects across **Machine Learning, Generative AI, RAG, AI Agents, an
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat&logo=Figma&logoColor=white)
 
----
+--- -->
 
 # 🌐 Connect With Me
 
